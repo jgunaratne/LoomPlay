@@ -67,7 +67,7 @@
     "If Plex denies access, enter a Plex token, not your password. Keep the token private.": {
       "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=170]"
     },
-    "Import music files. Cadence keeps a copy on this device.": {
+    "Import music files. LoomPlay keeps a copy on this device.": {
       "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=124]"
     },
     "Import from Files": {
@@ -169,7 +169,7 @@
     "Remove copy": {
       "comment": "Delete the imported copy, not the original file. [CHAR_LIMIT=60]"
     },
-    "Remove the copy from Cadence?": {
+    "Remove the copy from LoomPlay?": {
       "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
     },
     "Replace connection": {
@@ -202,7 +202,7 @@
     "Use HTTPS outside your home network. For local HTTP, use a private IP or .local name.": {
       "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=170]"
     },
-    "Use the address of your Plex Media Server, not app.plex.tv. Cadence saves this connection in the iOS Keychain.": {
+    "Use the address of your Plex Media Server, not app.plex.tv. LoomPlay saves this connection in the iOS Keychain.": {
       "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=220]"
     },
     "Your Plex library": {

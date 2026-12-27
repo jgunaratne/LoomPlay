@@ -66,7 +66,7 @@ struct ServerView: View {
         } footer: {
           VStack(alignment: .leading, spacing: 8) {
             Text(
-              "Use the address of your Plex Media Server, not app.plex.tv. Cadence saves this connection in the iOS Keychain."
+              "Use the address of your Plex Media Server, not app.plex.tv. LoomPlay saves this connection in the iOS Keychain."
             )
             if address.trimmingCharacters(in: .whitespacesAndNewlines).lowercased().hasPrefix(
               "http://")
@@ -243,7 +243,7 @@ struct GeminiSettings: View {
       Text("Gemini playlists")
     } footer: {
       Text(
-        "Your key stays in the iOS Keychain. When you create a playlist, Cadence sends the names of your songs, artists, albums and genres to Google. Usage may be billed to your key."
+        "Your key stays in the iOS Keychain. When you create a playlist, LoomPlay sends the names of your songs, artists, albums and genres to Google. Usage may be billed to your key."
       )
     }
     .onDisappear { checking?.cancel() }

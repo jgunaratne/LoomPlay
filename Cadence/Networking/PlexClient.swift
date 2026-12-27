@@ -321,7 +321,7 @@ enum PlexAuth {
     request.httpMethod = "POST"
     request.setValue("application/json", forHTTPHeaderField: "Accept")
     request.setValue(clientID.uuidString, forHTTPHeaderField: "X-Plex-Client-Identifier")
-    request.setValue("Cadence", forHTTPHeaderField: "X-Plex-Product")
+    request.setValue("LoomPlay", forHTTPHeaderField: "X-Plex-Product")
     let (data, response) = try await URLSession.shared.data(for: request)
     try PlexClient.validate(response)
     return try JSONDecoder().decode(Pin.self, from: data)
@@ -336,7 +336,7 @@ enum PlexAuth {
       ?? clientID.uuidString
     return URL(
       string:
-        "https://app.plex.tv/auth#?clientID=\(encodedClient)&code=\(encodedCode)&context%5Bdevice%5D%5Bproduct%5D=Cadence"
+        "https://app.plex.tv/auth#?clientID=\(encodedClient)&code=\(encodedCode)&context%5Bdevice%5D%5Bproduct%5D=LoomPlay"
     )
   }
 
@@ -347,7 +347,7 @@ enum PlexAuth {
     var request = URLRequest(url: url, timeoutInterval: 20)
     request.setValue("application/json", forHTTPHeaderField: "Accept")
     request.setValue(clientID.uuidString, forHTTPHeaderField: "X-Plex-Client-Identifier")
-    request.setValue("Cadence", forHTTPHeaderField: "X-Plex-Product")
+    request.setValue("LoomPlay", forHTTPHeaderField: "X-Plex-Product")
     for _ in 0..<90 {
       try Task.checkCancellation()
       let (data, response) = try await URLSession.shared.data(for: request)

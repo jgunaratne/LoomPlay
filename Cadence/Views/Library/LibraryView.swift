@@ -72,7 +72,7 @@ struct LibraryView: View {
       Text(library.alert ?? "")
     }
     .confirmationDialog(
-      "Remove the copy from Cadence?",
+      "Remove the copy from LoomPlay?",
       isPresented: Binding(
         get: { removal != nil }, set: { if !$0 { removal = nil } }),
       titleVisibility: .visible, presenting: removal
@@ -208,7 +208,7 @@ struct LibraryView: View {
           }
         }
         ToolbarItem(placement: .principal) {
-          Text(verbatim: "Cadence").font(.headline).foregroundStyle(Color.brand).fixedSize()
+          Text(verbatim: "LoomPlay").font(.headline).foregroundStyle(Color.brand).fixedSize()
             .accessibilityAddTraits(.isHeader)
         }
       }
@@ -296,7 +296,7 @@ private struct Welcome: View {
             .shadow(color: .black.opacity(0.16), radius: 20, y: 12)
             .accessibilityHidden(true)
           VStack(spacing: 8) {
-            Text(verbatim: "Cadence").font(.system(.largeTitle, design: .serif, weight: .bold))
+            Text(verbatim: "LoomPlay").font(.system(.largeTitle, design: .serif, weight: .bold))
               .foregroundStyle(Color.brand).accessibilityAddTraits(.isHeader)
             Text("Play music from your home server or this device.")
               .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)

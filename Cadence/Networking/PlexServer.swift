@@ -46,7 +46,7 @@ struct PlexServer: Codable, Sendable {
     var request = URLRequest(url: url, timeoutInterval: 25)
     request.setValue(accept, forHTTPHeaderField: "Accept")
     request.setValue(clientID.uuidString, forHTTPHeaderField: "X-Plex-Client-Identifier")
-    request.setValue("Cadence", forHTTPHeaderField: "X-Plex-Product")
+    request.setValue("LoomPlay", forHTTPHeaderField: "X-Plex-Product")
     request.setValue("iOS", forHTTPHeaderField: "X-Plex-Platform")
     request.setValue("1.0", forHTTPHeaderField: "X-Plex-Version")
     if !token.isEmpty { request.setValue(token, forHTTPHeaderField: "X-Plex-Token") }

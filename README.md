@@ -1,4 +1,4 @@
-# Cadence
+# LoomPlay
 
 A music player for iPhone and iPad, with CarPlay screens. It plays MP3, FLAC, M4A, MP4, OGG and WAV
 from your Plex server or from files on the device. It's written in SwiftUI and needs no packages or
@@ -55,7 +55,7 @@ CODE_SIGN_ENTITLEMENTS = Config/CarPlay.entitlements
 
 ```text
 Cadence/
-├── App/            # CadenceApp, RootView, Info.plist
+├── App/            # LoomPlayApp, RootView, Info.plist
 ├── Models/         # Song, SongDetails, Album, Artist, Genre, PlayQueue
 ├── Library/        # MusicLibrary, LocalMusic, Downloads, PlaylistStore
 ├── Networking/     # PlexServer, PlexClient, PlexStream, StreamRecorder, Connection, Artwork, Gemini, Keychain
@@ -82,5 +82,5 @@ CadenceTests/
 
 ## Privacy
 
-Your Plex token and Gemini key are kept in the iOS Keychain. Cadence allows plain HTTP so that it can
+Your Plex token and Gemini key are kept in the iOS Keychain. LoomPlay allows plain HTTP so that it can
 reach home servers. HTTP isn't encrypted, so use HTTPS when you connect from outside your home.

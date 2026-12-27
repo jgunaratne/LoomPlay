@@ -87,7 +87,7 @@ struct PlaylistsView: View {
       HStack {
         VStack(alignment: .leading, spacing: 4) {
           ProgressView("Gemini is choosing songs…")
-          Text("You can keep using Cadence.").font(.caption).foregroundStyle(.secondary)
+          Text("You can keep using LoomPlay.").font(.caption).foregroundStyle(.secondary)
         }
         Spacer()
         Button("Cancel") { store.cancelCreation() }.buttonStyle(.glass)
