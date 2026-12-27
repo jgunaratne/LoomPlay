@@ -1,4 +1,4 @@
-import SwiftUI
+import Foundation
 
 struct Genre: Identifiable, Equatable, Sendable {
   let id: String
@@ -59,19 +59,4 @@ struct Genre: Identifiable, Equatable, Sendable {
     "Lo-Fi", "Tribal", "Acid Punk", "Acid Jazz", "Polka", "Retro", "Musical", "Rock & Roll",
     "Hard Rock",
   ]
-}
-
-struct GenreLink: Hashable { let id: Genre.ID }
-
-struct GenreRow: View {
-  let genre: Genre
-
-  var body: some View {
-    HStack {
-      Text(genre.title).font(.headline)
-      Spacer()
-      Text(genre.songs.count == 1 ? "1 song" : "\(genre.songs.count) songs").font(.subheadline)
-        .foregroundStyle(.secondary)
-    }.frame(minHeight: 44).accessibilityElement(children: .combine)
-  }
 }

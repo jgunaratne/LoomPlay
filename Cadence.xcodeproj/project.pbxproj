@@ -8,7 +8,7 @@
 		AA0000000000000000000064 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = Albums.swift;
+			path = CadenceApp.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000065 = {
@@ -17,28 +17,34 @@
 		};
 		AA0000000000000000000066 = {
 			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = Artists.swift;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000067 = {
-			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000066;
-		};
-		AA0000000000000000000068 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = Artwork.swift;
+			path = RootView.swift;
 			sourceTree = "<group>";
 		};
-		AA0000000000000000000069 = {
+		AA0000000000000000000068 = {
 			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000068;
+			fileRef = AA0000000000000000000067;
+		};
+		AA0000000000000000000069 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000064,
+				AA0000000000000000000066,
+				AA0000000000000000000067,
+			);
+			path = App;
+			sourceTree = "<group>";
 		};
 		AA000000000000000000006A = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = BottomBar.swift;
+			path = OggVorbis.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000006B = {
@@ -48,7 +54,7 @@
 		AA000000000000000000006C = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = CadenceApp.swift;
+			path = Player.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000006D = {
@@ -58,7 +64,7 @@
 		AA000000000000000000006E = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = CarPlayScene.swift;
+			path = VorbisDecoder.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000006F = {
@@ -66,24 +72,32 @@
 			fileRef = AA000000000000000000006E;
 		};
 		AA0000000000000000000070 = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = Connection.swift;
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000006A,
+				AA000000000000000000006C,
+				AA000000000000000000006E,
+			);
+			path = Audio;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000071 = {
-			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000070;
-		};
-		AA0000000000000000000072 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = DownloadControls.swift;
+			path = CarPlayScene.swift;
 			sourceTree = "<group>";
 		};
-		AA0000000000000000000073 = {
+		AA0000000000000000000072 = {
 			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000072;
+			fileRef = AA0000000000000000000071;
+		};
+		AA0000000000000000000073 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000071,
+			);
+			path = CarPlay;
+			sourceTree = "<group>";
 		};
 		AA0000000000000000000074 = {
 			isa = PBXFileReference;
@@ -98,7 +112,7 @@
 		AA0000000000000000000076 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = DownloadsView.swift;
+			path = LocalMusic.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000077 = {
@@ -108,7 +122,7 @@
 		AA0000000000000000000078 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = Gemini.swift;
+			path = MusicLibrary.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000079 = {
@@ -118,7 +132,7 @@
 		AA000000000000000000007A = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = Genres.swift;
+			path = PlaylistStore.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000007B = {
@@ -126,79 +140,93 @@
 			fileRef = AA000000000000000000007A;
 		};
 		AA000000000000000000007C = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = Keychain.swift;
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000074,
+				AA0000000000000000000076,
+				AA0000000000000000000078,
+				AA000000000000000000007A,
+			);
+			path = Library;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000007D = {
-			isa = PBXBuildFile;
-			fileRef = AA000000000000000000007C;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Album.swift;
+			sourceTree = "<group>";
 		};
 		AA000000000000000000007E = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = LocalMusic.swift;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA000000000000000000007D;
 		};
 		AA000000000000000000007F = {
-			isa = PBXBuildFile;
-			fileRef = AA000000000000000000007E;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Artist.swift;
+			sourceTree = "<group>";
 		};
 		AA0000000000000000000080 = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = MusicLibrary.swift;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA000000000000000000007F;
 		};
 		AA0000000000000000000081 = {
-			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000080;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Genre.swift;
+			sourceTree = "<group>";
 		};
 		AA0000000000000000000082 = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = NowPlaying.swift;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA0000000000000000000081;
 		};
 		AA0000000000000000000083 = {
-			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000082;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlayQueue.swift;
+			sourceTree = "<group>";
 		};
 		AA0000000000000000000084 = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = OggVorbis.swift;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA0000000000000000000083;
 		};
 		AA0000000000000000000085 = {
-			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000084;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Song.swift;
+			sourceTree = "<group>";
 		};
 		AA0000000000000000000086 = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = Player.swift;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA0000000000000000000085;
 		};
 		AA0000000000000000000087 = {
-			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000086;
-		};
-		AA0000000000000000000088 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = PlaylistStore.swift;
+			path = SongDetails.swift;
 			sourceTree = "<group>";
 		};
-		AA0000000000000000000089 = {
+		AA0000000000000000000088 = {
 			isa = PBXBuildFile;
-			fileRef = AA0000000000000000000088;
+			fileRef = AA0000000000000000000087;
+		};
+		AA0000000000000000000089 = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000007D,
+				AA000000000000000000007F,
+				AA0000000000000000000081,
+				AA0000000000000000000083,
+				AA0000000000000000000085,
+				AA0000000000000000000087,
+			);
+			path = Models;
+			sourceTree = "<group>";
 		};
 		AA000000000000000000008A = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = PlaylistViews.swift;
+			path = Artwork.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000008B = {
@@ -208,7 +236,7 @@
 		AA000000000000000000008C = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = PlexClient.swift;
+			path = Connection.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000008D = {
@@ -218,7 +246,7 @@
 		AA000000000000000000008E = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = PlexServer.swift;
+			path = Gemini.swift;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000008F = {
@@ -228,7 +256,7 @@
 		AA0000000000000000000090 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = PlexStream.swift;
+			path = Keychain.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000091 = {
@@ -238,7 +266,7 @@
 		AA0000000000000000000092 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = ServerView.swift;
+			path = PlexClient.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000093 = {
@@ -248,7 +276,7 @@
 		AA0000000000000000000094 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = Song.swift;
+			path = PlexServer.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000095 = {
@@ -258,7 +286,7 @@
 		AA0000000000000000000096 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = SongDetails.swift;
+			path = PlexStream.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000097 = {
@@ -276,35 +304,44 @@
 			fileRef = AA0000000000000000000098;
 		};
 		AA000000000000000000009A = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = Style.swift;
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000008A,
+				AA000000000000000000008C,
+				AA000000000000000000008E,
+				AA0000000000000000000090,
+				AA0000000000000000000092,
+				AA0000000000000000000094,
+				AA0000000000000000000096,
+				AA0000000000000000000098,
+			);
+			path = Networking;
 			sourceTree = "<group>";
 		};
 		AA000000000000000000009B = {
-			isa = PBXBuildFile;
-			fileRef = AA000000000000000000009A;
+			isa = PBXFileReference;
+			lastKnownFileType = folder.iconcomposer.icon;
+			path = AppIcon.icon;
+			sourceTree = "<group>";
 		};
 		AA000000000000000000009C = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = VorbisDecoder.swift;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA000000000000000000009B;
 		};
 		AA000000000000000000009D = {
-			isa = PBXBuildFile;
-			fileRef = AA000000000000000000009C;
-		};
-		AA000000000000000000009E = {
-			isa = PBXFileReference;
-			lastKnownFileType = text.plist.xml;
-			path = Info.plist;
-			sourceTree = "<group>";
-		};
-		AA000000000000000000009F = {
 			isa = PBXFileReference;
 			lastKnownFileType = folder.assetcatalog;
 			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000009E = {
+			isa = PBXBuildFile;
+			fileRef = AA000000000000000000009D;
+		};
+		AA000000000000000000009F = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json.xcstrings;
+			path = Localizable.xcstrings;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000A0 = {
@@ -312,69 +349,81 @@
 			fileRef = AA000000000000000000009F;
 		};
 		AA00000000000000000000A1 = {
-			isa = PBXFileReference;
-			lastKnownFileType = folder.iconcomposer.icon;
-			path = AppIcon.icon;
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000009B,
+				AA000000000000000000009D,
+				AA000000000000000000009F,
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000A2 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000A1;
-		};
-		AA00000000000000000000A3 = {
-			isa = PBXFileReference;
-			lastKnownFileType = text.json.xcstrings;
-			path = Localizable.xcstrings;
-			sourceTree = "<group>";
-		};
-		AA00000000000000000000A4 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000A3;
-		};
-		AA00000000000000000000A5 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = CadenceTests.swift;
+			path = BottomBar.swift;
 			sourceTree = "<group>";
+		};
+		AA00000000000000000000A3 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000A2;
+		};
+		AA00000000000000000000A4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CoverView.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A5 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000A4;
 		};
 		AA00000000000000000000A6 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000A5;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DownloadControls.swift;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000A7 = {
-			isa = PBXFileReference;
-			lastKnownFileType = audio.mp3;
-			path = Fixtures/tone.mp3;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000A6;
 		};
 		AA00000000000000000000A8 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000A7;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SelectionControls.swift;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000A9 = {
-			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/tone.flac;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000A8;
 		};
 		AA00000000000000000000AA = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000A9;
-		};
-		AA00000000000000000000AB = {
 			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/tone.m4a;
+			lastKnownFileType = sourcecode.swift;
+			path = Style.swift;
 			sourceTree = "<group>";
 		};
-		AA00000000000000000000AC = {
+		AA00000000000000000000AB = {
 			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000AB;
+			fileRef = AA00000000000000000000AA;
+		};
+		AA00000000000000000000AC = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000A2,
+				AA00000000000000000000A4,
+				AA00000000000000000000A6,
+				AA00000000000000000000A8,
+				AA00000000000000000000AA,
+			);
+			path = Components;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000AD = {
 			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/tone.mp4;
+			lastKnownFileType = sourcecode.swift;
+			path = DownloadsView.swift;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000AE = {
@@ -382,59 +431,68 @@
 			fileRef = AA00000000000000000000AD;
 		};
 		AA00000000000000000000AF = {
-			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/tone.wav;
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000AD,
+			);
+			path = Downloads;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000B0 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000AF;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AlbumViews.swift;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000B1 = {
-			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/tone.ogg;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000B0;
 		};
 		AA00000000000000000000B2 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000B1;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ArtistViews.swift;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000B3 = {
-			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/alac.m4a;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000B2;
 		};
 		AA00000000000000000000B4 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000B3;
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GenreViews.swift;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000B5 = {
-			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/opus.ogg;
-			sourceTree = "<group>";
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000B4;
 		};
 		AA00000000000000000000B6 = {
-			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000B5;
-		};
-		AA00000000000000000000B7 = {
 			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/stereo.ogg;
+			lastKnownFileType = sourcecode.swift;
+			path = LibraryView.swift;
 			sourceTree = "<group>";
 		};
-		AA00000000000000000000B8 = {
+		AA00000000000000000000B7 = {
 			isa = PBXBuildFile;
-			fileRef = AA00000000000000000000B7;
+			fileRef = AA00000000000000000000B6;
+		};
+		AA00000000000000000000B8 = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000B0,
+				AA00000000000000000000B2,
+				AA00000000000000000000B4,
+				AA00000000000000000000B6,
+			);
+			path = Library;
+			sourceTree = "<group>";
 		};
 		AA00000000000000000000B9 = {
 			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/stereo.wav;
+			lastKnownFileType = sourcecode.swift;
+			path = MiniPlayer.swift;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000BA = {
@@ -443,13 +501,335 @@
 		};
 		AA00000000000000000000BB = {
 			isa = PBXFileReference;
-			lastKnownFileType = file;
-			path = Fixtures/minutes.mp3;
+			lastKnownFileType = sourcecode.swift;
+			path = NowPlayingView.swift;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000BC = {
 			isa = PBXBuildFile;
 			fileRef = AA00000000000000000000BB;
+		};
+		AA00000000000000000000BD = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000B9,
+				AA00000000000000000000BB,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000BE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlaylistViews.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000BF = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000BE;
+		};
+		AA00000000000000000000C0 = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000BE,
+			);
+			path = Playlists;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000C1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ServerView.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000C2 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000C1;
+		};
+		AA00000000000000000000C3 = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000C1,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000C4 = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000AC,
+				AA00000000000000000000AF,
+				AA00000000000000000000B8,
+				AA00000000000000000000BD,
+				AA00000000000000000000C0,
+				AA00000000000000000000C3,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000006 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000069,
+				AA0000000000000000000070,
+				AA0000000000000000000073,
+				AA000000000000000000007C,
+				AA0000000000000000000089,
+				AA000000000000000000009A,
+				AA00000000000000000000A1,
+				AA00000000000000000000C4,
+			);
+			path = Cadence;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000C5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = alac.m4a;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000C6 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000C5;
+		};
+		AA00000000000000000000C7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = audio.mp3;
+			path = minutes.mp3;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000C8 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000C7;
+		};
+		AA00000000000000000000C9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = opus.ogg;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000CA = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000C9;
+		};
+		AA00000000000000000000CB = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = stereo.ogg;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000CC = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000CB;
+		};
+		AA00000000000000000000CD = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = stereo.wav;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000CE = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000CD;
+		};
+		AA00000000000000000000CF = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = tone.flac;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000D0 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000CF;
+		};
+		AA00000000000000000000D1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = tone.m4a;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000D2 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000D1;
+		};
+		AA00000000000000000000D3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = audio.mp3;
+			path = tone.mp3;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000D4 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000D3;
+		};
+		AA00000000000000000000D5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = tone.mp4;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000D6 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000D5;
+		};
+		AA00000000000000000000D7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = tone.ogg;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000D8 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000D7;
+		};
+		AA00000000000000000000D9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = tone.wav;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000DA = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000D9;
+		};
+		AA00000000000000000000DB = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000C5,
+				AA00000000000000000000C7,
+				AA00000000000000000000C9,
+				AA00000000000000000000CB,
+				AA00000000000000000000CD,
+				AA00000000000000000000CF,
+				AA00000000000000000000D1,
+				AA00000000000000000000D3,
+				AA00000000000000000000D5,
+				AA00000000000000000000D7,
+				AA00000000000000000000D9,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000DC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlexFixture.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000DD = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000DC;
+		};
+		AA00000000000000000000DE = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000DB,
+				AA00000000000000000000DC,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000DF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CarPlayTests.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E0 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000DF;
+		};
+		AA00000000000000000000E1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DownloadsAndPlaylistsTests.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E2 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000E1;
+		};
+		AA00000000000000000000E3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LibraryGroupingTests.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E4 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000E3;
+		};
+		AA00000000000000000000E5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = OggVorbisTests.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E6 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000E5;
+		};
+		AA00000000000000000000E7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlayerTests.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E8 = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000E7;
+		};
+		AA00000000000000000000E9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlexClientTests.swift;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000EA = {
+			isa = PBXBuildFile;
+			fileRef = AA00000000000000000000E9;
+		};
+		AA0000000000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000DE,
+				AA00000000000000000000DF,
+				AA00000000000000000000E1,
+				AA00000000000000000000E3,
+				AA00000000000000000000E5,
+				AA00000000000000000000E7,
+				AA00000000000000000000E9,
+			);
+			path = CadenceTests;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000EB = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Cadence.xcconfig;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000EC = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = CarPlay.entitlements;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000ED = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = Local.xcconfig.example;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000D = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000EB,
+				AA00000000000000000000EC,
+				AA00000000000000000000ED,
+			);
+			path = Config;
+			sourceTree = "<group>";
 		};
 		AA0000000000000000000003 = {
 			isa = PBXFileReference;
@@ -465,73 +845,10 @@
 			path = CadenceTests.xctest;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
-		AA0000000000000000000005 = {
-			isa = PBXGroup;
-			children = (
-				AA0000000000000000000006,
-				AA0000000000000000000007,
-				AA000000000000000000000D,
-				AA0000000000000000000008,
-			);
-			sourceTree = "<group>";
-		};
-		AA0000000000000000000006 = {
-			isa = PBXGroup;
-			children = (
-				AA0000000000000000000064,
-				AA0000000000000000000066,
-				AA0000000000000000000068,
-				AA000000000000000000006A,
-				AA000000000000000000006C,
-				AA000000000000000000006E,
-				AA0000000000000000000070,
-				AA0000000000000000000072,
-				AA0000000000000000000074,
-				AA0000000000000000000076,
-				AA0000000000000000000078,
-				AA000000000000000000007A,
-				AA000000000000000000007C,
-				AA000000000000000000007E,
-				AA0000000000000000000080,
-				AA0000000000000000000082,
-				AA0000000000000000000084,
-				AA0000000000000000000086,
-				AA0000000000000000000088,
-				AA000000000000000000008A,
-				AA000000000000000000008C,
-				AA000000000000000000008E,
-				AA0000000000000000000090,
-				AA0000000000000000000092,
-				AA0000000000000000000094,
-				AA0000000000000000000096,
-				AA0000000000000000000098,
-				AA000000000000000000009A,
-				AA000000000000000000009C,
-				AA000000000000000000009E,
-				AA000000000000000000009F,
-				AA00000000000000000000A1,
-				AA00000000000000000000A3,
-			);
-			path = Cadence;
-			sourceTree = "<group>";
-		};
-		AA0000000000000000000007 = {
-			isa = PBXGroup;
-			children = (
-				AA00000000000000000000A5,
-				AA00000000000000000000A7,
-				AA00000000000000000000A9,
-				AA00000000000000000000AB,
-				AA00000000000000000000AD,
-				AA00000000000000000000AF,
-				AA00000000000000000000B1,
-				AA00000000000000000000B3,
-				AA00000000000000000000B5,
-				AA00000000000000000000B7,
-				AA00000000000000000000B9,
-				AA00000000000000000000BB,
-			);
-			path = CadenceTests;
+		AA00000000000000000000EE = {
+			isa = PBXFileReference;
+			lastKnownFileType = file;
+			path = README.md;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000008 = {
@@ -541,6 +858,17 @@
 				AA0000000000000000000004,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000005 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000006,
+				AA0000000000000000000007,
+				AA000000000000000000000D,
+				AA00000000000000000000EE,
+				AA0000000000000000000008,
+			);
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000009 = {
@@ -555,41 +883,13 @@
 			target = AA000000000000000000000A;
 			targetProxy = AA0000000000000000000009;
 		};
-		AA000000000000000000000E = {
-			isa = PBXFileReference;
-			lastKnownFileType = text.xcconfig;
-			path = Cadence.xcconfig;
-			sourceTree = "<group>";
-		};
-		AA000000000000000000000F = {
-			isa = PBXFileReference;
-			lastKnownFileType = text.plist.entitlements;
-			path = CarPlay.entitlements;
-			sourceTree = "<group>";
-		};
-		AA0000000000000000000010 = {
-			isa = PBXFileReference;
-			lastKnownFileType = text;
-			path = Local.xcconfig.example;
-			sourceTree = "<group>";
-		};
-		AA000000000000000000000D = {
-			isa = PBXGroup;
-			children = (
-				AA000000000000000000000E,
-				AA000000000000000000000F,
-				AA0000000000000000000010,
-			);
-			path = Config;
-			sourceTree = "<group>";
-		};
-		AA00000000000000000000BD = {
+		AA00000000000000000000EF = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -607,15 +907,15 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 			};
 			name = Debug;
-			baseConfigurationReference = AA000000000000000000000E;
+			baseConfigurationReference = AA00000000000000000000EB;
 		};
-		AA00000000000000000000BE = {
+		AA00000000000000000000F0 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -632,22 +932,22 @@
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
-			baseConfigurationReference = AA000000000000000000000E;
+			baseConfigurationReference = AA00000000000000000000EB;
 		};
-		AA00000000000000000000BF = {
+		AA00000000000000000000F1 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00000000000000000000BD,
-				AA00000000000000000000BE,
+				AA00000000000000000000EF,
+				AA00000000000000000000F0,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00000000000000000000C0 = {
+		AA00000000000000000000F2 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID)";
-				INFOPLIST_FILE = Cadence/Info.plist;
+				INFOPLIST_FILE = Cadence/App/Info.plist;
 				GENERATE_INFOPLIST_FILE = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -658,11 +958,11 @@
 			};
 			name = Debug;
 		};
-		AA00000000000000000000C1 = {
+		AA00000000000000000000F3 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID)";
-				INFOPLIST_FILE = Cadence/Info.plist;
+				INFOPLIST_FILE = Cadence/App/Info.plist;
 				GENERATE_INFOPLIST_FILE = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -673,16 +973,16 @@
 			};
 			name = Release;
 		};
-		AA00000000000000000000C2 = {
+		AA00000000000000000000F4 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00000000000000000000C0,
-				AA00000000000000000000C1,
+				AA00000000000000000000F2,
+				AA00000000000000000000F3,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00000000000000000000C3 = {
+		AA00000000000000000000F5 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID).tests";
@@ -698,7 +998,7 @@
 			};
 			name = Debug;
 		};
-		AA00000000000000000000C4 = {
+		AA00000000000000000000F6 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID).tests";
@@ -714,38 +1014,35 @@
 			};
 			name = Release;
 		};
-		AA00000000000000000000C5 = {
+		AA00000000000000000000F7 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00000000000000000000C3,
-				AA00000000000000000000C4,
+				AA00000000000000000000F5,
+				AA00000000000000000000F6,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00000000000000000000C6 = {
+		AA00000000000000000000F8 = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				AA0000000000000000000065,
-				AA0000000000000000000067,
-				AA0000000000000000000069,
+				AA0000000000000000000068,
 				AA000000000000000000006B,
 				AA000000000000000000006D,
 				AA000000000000000000006F,
-				AA0000000000000000000071,
-				AA0000000000000000000073,
+				AA0000000000000000000072,
 				AA0000000000000000000075,
 				AA0000000000000000000077,
 				AA0000000000000000000079,
 				AA000000000000000000007B,
-				AA000000000000000000007D,
-				AA000000000000000000007F,
-				AA0000000000000000000081,
-				AA0000000000000000000083,
-				AA0000000000000000000085,
-				AA0000000000000000000087,
-				AA0000000000000000000089,
+				AA000000000000000000007E,
+				AA0000000000000000000080,
+				AA0000000000000000000082,
+				AA0000000000000000000084,
+				AA0000000000000000000086,
+				AA0000000000000000000088,
 				AA000000000000000000008B,
 				AA000000000000000000008D,
 				AA000000000000000000008F,
@@ -754,36 +1051,48 @@
 				AA0000000000000000000095,
 				AA0000000000000000000097,
 				AA0000000000000000000099,
-				AA000000000000000000009B,
-				AA000000000000000000009D,
+				AA00000000000000000000A3,
+				AA00000000000000000000A5,
+				AA00000000000000000000A7,
+				AA00000000000000000000A9,
+				AA00000000000000000000AB,
+				AA00000000000000000000AE,
+				AA00000000000000000000B1,
+				AA00000000000000000000B3,
+				AA00000000000000000000B5,
+				AA00000000000000000000B7,
+				AA00000000000000000000BA,
+				AA00000000000000000000BC,
+				AA00000000000000000000BF,
+				AA00000000000000000000C2,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AA00000000000000000000C7 = {
+		AA00000000000000000000F9 = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AA00000000000000000000C8 = {
+		AA00000000000000000000FA = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA000000000000000000009C,
+				AA000000000000000000009E,
 				AA00000000000000000000A0,
-				AA00000000000000000000A2,
-				AA00000000000000000000A4,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		AA000000000000000000000A = {
 			isa = PBXNativeTarget;
 			name = Cadence;
-			buildConfigurationList = AA00000000000000000000C2;
+			buildConfigurationList = AA00000000000000000000F4;
 			buildPhases = (
-				AA00000000000000000000C6,
-				AA00000000000000000000C7,
-				AA00000000000000000000C8,
+				AA00000000000000000000F8,
+				AA00000000000000000000F9,
+				AA00000000000000000000FA,
 			);
 			buildRules = (
 			);
@@ -793,47 +1102,53 @@
 			productReference = AA0000000000000000000003;
 			productType = "com.apple.product-type.application";
 		};
-		AA00000000000000000000C9 = {
+		AA00000000000000000000FB = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000000A6,
+				AA00000000000000000000DD,
+				AA00000000000000000000E0,
+				AA00000000000000000000E2,
+				AA00000000000000000000E4,
+				AA00000000000000000000E6,
+				AA00000000000000000000E8,
+				AA00000000000000000000EA,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AA00000000000000000000CA = {
+		AA00000000000000000000FC = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AA00000000000000000000CB = {
+		AA00000000000000000000FD = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000000A8,
-				AA00000000000000000000AA,
-				AA00000000000000000000AC,
-				AA00000000000000000000AE,
-				AA00000000000000000000B0,
-				AA00000000000000000000B2,
-				AA00000000000000000000B4,
-				AA00000000000000000000B6,
-				AA00000000000000000000B8,
-				AA00000000000000000000BA,
-				AA00000000000000000000BC,
+				AA00000000000000000000C6,
+				AA00000000000000000000C8,
+				AA00000000000000000000CA,
+				AA00000000000000000000CC,
+				AA00000000000000000000CE,
+				AA00000000000000000000D0,
+				AA00000000000000000000D2,
+				AA00000000000000000000D4,
+				AA00000000000000000000D6,
+				AA00000000000000000000D8,
+				AA00000000000000000000DA,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		AA000000000000000000000B = {
 			isa = PBXNativeTarget;
 			name = CadenceTests;
-			buildConfigurationList = AA00000000000000000000C5;
+			buildConfigurationList = AA00000000000000000000F7;
 			buildPhases = (
-				AA00000000000000000000C9,
-				AA00000000000000000000CA,
-				AA00000000000000000000CB,
+				AA00000000000000000000FB,
+				AA00000000000000000000FC,
+				AA00000000000000000000FD,
 			);
 			buildRules = (
 			);
@@ -848,20 +1163,20 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastSwiftUpdateCheck = 1600;
-				LastUpgradeCheck = 1600;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					AA000000000000000000000A = {
-						CreatedOnToolsVersion = 16.0;
+						CreatedOnToolsVersion = 26.0;
 						ProvisioningStyle = Automatic;
 					};
 					AA000000000000000000000B = {
-						CreatedOnToolsVersion = 16.0;
+						CreatedOnToolsVersion = 26.0;
 						TestTargetID = AA000000000000000000000A;
 					};
 				};
 			};
-			buildConfigurationList = AA00000000000000000000BF;
+			buildConfigurationList = AA00000000000000000000F1;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;

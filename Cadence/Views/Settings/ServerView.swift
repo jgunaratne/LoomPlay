@@ -176,3 +176,89 @@ struct ServerView: View {
     }
   }
 }
+
+/// Settings shown with the Plex connection.
+struct DownloadSettings: View {
+  let downloads: Downloads
+  @State private var confirmRemoval = false
+
+  var body: some View {
+    Section {
+      Toggle(
+        "Save songs as I play them",
+        isOn: Binding(
+          get: { downloads.savesWhilePlaying }, set: { downloads.savesWhilePlaying = $0 }))
+      Toggle(
+        "Download over cellular",
+        isOn: Binding(get: { downloads.usesCellular }, set: { downloads.usesCellular = $0 }))
+      if !downloads.items.isEmpty {
+        LabeledContent("Storage used") {
+          Text(downloads.storageUsed(), format: .byteCount(style: .file))
+        }
+        Button("Remove all downloads", role: .destructive) { confirmRemoval = true }
+          .confirmationDialog(
+            "Remove all downloaded music from this device?", isPresented: $confirmRemoval,
+            titleVisibility: .visible
+          ) {
+            Button("Remove all downloads", role: .destructive) { downloads.removeAll() }
+          }
+      }
+    } header: {
+      Text("Downloads")
+    } footer: {
+      Text(
+        "Songs you stream are kept for offline listening. Saving pauses when your iPhone has less than 2 GB free."
+      )
+    }
+  }
+}
+
+struct GeminiSettings: View {
+  let store: PlaylistStore
+  @State private var key = ""
+  @State private var problem: String?
+  @State private var checking: Task<Void, Never>?
+
+  var body: some View {
+    Section {
+      if store.hasGeminiKey {
+        Label("Key saved", systemImage: "checkmark.circle")
+        Button("Remove key", role: .destructive) {
+          do { try store.forgetGeminiKey() } catch { problem = error.localizedDescription }
+        }
+      } else {
+        SecureField("Gemini API key", text: $key).textInputAutocapitalization(.never)
+          .autocorrectionDisabled().frame(minHeight: 44).disabled(checking != nil)
+        if checking != nil {
+          ProgressView("Checking key…")
+        } else {
+          Button("Save key", action: save).disabled(key.isEmpty)
+        }
+        if let url = URL(string: "https://aistudio.google.com/apikey") {
+          Link("Get a key from Google AI Studio", destination: url)
+        }
+      }
+      if let problem { Label(problem, systemImage: "exclamationmark.triangle") }
+    } header: {
+      Text("Gemini playlists")
+    } footer: {
+      Text(
+        "Your key stays in the iOS Keychain. When you create a playlist, Cadence sends the names of your songs, artists, albums and genres to Google. Usage may be billed to your key."
+      )
+    }
+    .onDisappear { checking?.cancel() }
+  }
+
+  private func save() {
+    problem = nil
+    checking = Task {
+      defer { checking = nil }
+      do {
+        try await store.saveGeminiKey(key)
+        key = ""
+      } catch {
+        if !Task.isCancelled { problem = error.localizedDescription }
+      }
+    }
+  }
+}

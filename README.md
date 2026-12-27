@@ -51,18 +51,34 @@ doesn't appear in the car. Once your provisioning profile includes it, add this 
 CODE_SIGN_ENTITLEMENTS = Config/CarPlay.entitlements
 ```
 
-## Where things are
+## Project layout
 
-| Files | What they do |
-| --- | --- |
-| `CadenceApp`, `BottomBar`, `NowPlaying` | Main screens and playback controls |
-| `Albums`, `Artists`, `Genres`, `SongDetails` | Grouping, and filling in missing song details |
-| `MusicLibrary`, `LocalMusic`, `Downloads` | The library, imported files and downloads |
-| `PlexServer`, `PlexClient`, `PlexStream`, `StreamRecorder` | Connecting, streaming and saving while playing |
-| `Player` | Playback, queue and lock screen controls |
-| `OggVorbis`, `VorbisDecoder` | Playing OGG Vorbis files, which iOS can't play itself |
-| `PlaylistStore`, `PlaylistViews`, `Gemini` | Playlists, including ones made by Gemini |
-| `CarPlayScene` | CarPlay screens |
+```text
+Cadence/
+├── App/            # CadenceApp, RootView, Info.plist
+├── Models/         # Song, SongDetails, Album, Artist, Genre, PlayQueue
+├── Library/        # MusicLibrary, LocalMusic, Downloads, PlaylistStore
+├── Networking/     # PlexServer, PlexClient, PlexStream, StreamRecorder, Connection, Artwork, Gemini, Keychain
+├── Audio/          # Player, OggVorbis, VorbisDecoder (pure-Swift Vorbis I decoder)
+├── CarPlay/        # CarPlayScene
+├── Views/
+│   ├── Components/ # Style, BottomBar, CoverView, SelectionControls, DownloadControls
+│   ├── Library/    # LibraryView, AlbumViews, ArtistViews, GenreViews
+│   ├── Player/     # MiniPlayer, NowPlayingView
+│   ├── Playlists/  # PlaylistViews
+│   ├── Downloads/  # DownloadsView
+│   └── Settings/   # ServerView (Plex, Downloads, Gemini settings)
+└── Resources/      # Assets.xcassets, AppIcon.icon, Localizable.xcstrings
+
+CadenceTests/
+├── Support/        # PlexFixture and audio test fixtures
+├── PlexClientTests.swift
+├── PlayerTests.swift
+├── OggVorbisTests.swift
+├── LibraryGroupingTests.swift
+├── DownloadsAndPlaylistsTests.swift
+└── CarPlayTests.swift
+```
 
 ## Privacy
 
