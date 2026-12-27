@@ -1,0 +1,216 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ of %@": {
+      "comment": "VoiceOver slider value; elapsed time followed by total song duration, e.g., 10 seconds of 3 minutes. [CHAR_LIMIT=60]"
+    },
+    "Add music to your Plex server, then refresh the library in Plex settings.": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=146]"
+    },
+    "Cancel": {
+      "comment": "Dismiss the Plex connection form without saving. [CHAR_LIMIT=60]"
+    },
+    "Can’t access the Keychain. Unlock your device and try again.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=120]"
+    },
+    "Can’t open those files. Check that they’re available in Files, then try again.": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=156]"
+    },
+    "Can’t open your music folder. Unlock your device and try again.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=126]"
+    },
+    "Can’t play this file. Try importing it again.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=90]"
+    },
+    "Can’t play this song. Check your Plex connection, then tap Retry.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=130]"
+    },
+    "Can’t reach Plex. Check your Wi-Fi, server address and Local Network permission in Settings.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=184]"
+    },
+    "Can’t remove this copy. Try again after you unlock your device.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=126]"
+    },
+    "Checking server…": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "Clear search": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Connect to Plex": {
+      "comment": "Open or submit the home server connection form. [CHAR_LIMIT=60]"
+    },
+    "Couldn’t import %@. Check that they’re MP3, FLAC, M4A, MP4, OGG or WAV files and that you have free space.": {
+      "comment": "Recovery message when accessing or playing music; %@ is a list of file names like Intro.mp3. [CHAR_LIMIT=204]"
+    },
+    "Done": {
+      "comment": "Return to the library without stopping the music. [CHAR_LIMIT=60]"
+    },
+    "Enter your server URL with http:// or https://, not the Plex website.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=138]"
+    },
+    "Forget server": {
+      "comment": "Disconnect from Plex and remove the saved credentials. [CHAR_LIMIT=60]"
+    },
+    "Forget this server and delete its saved token?": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=92]"
+    },
+    "HTTP sends music and tokens without encryption. Only use it on trusted home Wi-Fi. Prefer HTTPS.": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=192]"
+    },
+    "Help connecting": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "Home server": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "If Plex denies access, enter a Plex token, not your password. Keep the token private.": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=170]"
+    },
+    "Import music files. Cadence keeps a copy on this device.": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=124]"
+    },
+    "Import from Files": {
+      "comment": "Open the iOS Files picker to copy songs into the app. [CHAR_LIMIT=60]"
+    },
+    "Importing music…": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Library": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Listen offline": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Loading Plex music…": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Loading…": {
+      "comment": "Playback control or status in the music player. [CHAR_LIMIT=60]"
+    },
+    "Music library": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Next song": {
+      "comment": "Playback control or status in the music player. [CHAR_LIMIT=60]"
+    },
+    "No songs found": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "No music libraries found. Add a music library in Plex or check your access.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=150]"
+    },
+    "Now Playing": {
+      "comment": "Title of the current song screen. [CHAR_LIMIT=60]"
+    },
+    "OK": {
+      "comment": "Dismiss the error alert. [CHAR_LIMIT=60]"
+    },
+    "On Device": {
+      "comment": "Names the local music source for imported files. [CHAR_LIMIT=60]"
+    },
+    "On your home Wi-Fi, enter the address of the computer running Plex, including its port. For example: http://music.local:32400": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=250]"
+    },
+    "Opening library…": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Opens Now Playing": {
+      "comment": "Playback control or status in the music player. [CHAR_LIMIT=60]"
+    },
+    "Optional if your server allows it": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=66]"
+    },
+    "Options for %@": {
+      "comment": "VoiceOver menu name; %@ is a song title such as Intro. [CHAR_LIMIT=60]"
+    },
+    "Pause": {
+      "comment": "Pause playing the current song. [CHAR_LIMIT=60]"
+    },
+    "Play": {
+      "comment": "Start or resume playing the current song. [CHAR_LIMIT=60]"
+    },
+    "Play music from your home server or this device.": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=122]"
+    },
+    "Play all": {
+      "comment": "Start the visible list of songs in order. [CHAR_LIMIT=60]"
+    },
+    "Playback failed": {
+      "comment": "Playback control or status in the music player. [CHAR_LIMIT=60]"
+    },
+    "Playback position": {
+      "comment": "Playback control or status in the music player. [CHAR_LIMIT=60]"
+    },
+    "Plex": {
+      "comment": "Names the Plex server source. [CHAR_LIMIT=60]"
+    },
+    "Plex denied access. Enter a valid Plex token for this server.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=122]"
+    },
+    "Plex guide to authentication tokens": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=70]"
+    },
+    "Plex settings": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "Plex token": {
+      "comment": "Field for a private Plex authentication token. [CHAR_LIMIT=60]"
+    },
+    "Previous song or restart": {
+      "comment": "Playback control or status in the music player. [CHAR_LIMIT=60]"
+    },
+    "Queue": {
+      "comment": "Name of the list of songs in playback order. [CHAR_LIMIT=60]"
+    },
+    "Refresh library": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "Remove copy": {
+      "comment": "Delete the imported copy, not the original file. [CHAR_LIMIT=60]"
+    },
+    "Remove the copy from Cadence?": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Replace connection": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "Retry": {
+      "comment": "Restart the song after a playback error. [CHAR_LIMIT=60]"
+    },
+    "Saved server": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=60]"
+    },
+    "Server URL": {
+      "comment": "Field for the web address of the Plex server. [CHAR_LIMIT=60]"
+    },
+    "Shuffle": {
+      "comment": "Play the visible list in random order. [CHAR_LIMIT=60]"
+    },
+    "Song, artist or album": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Stream music from your home server.": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=96]"
+    },
+    "This doesn’t look like a Plex server. Check the URL and port, usually 32400.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=152]"
+    },
+    "Try again": {
+      "comment": "Retry loading music from the saved Plex server. [CHAR_LIMIT=60]"
+    },
+    "Use HTTPS outside your home network. For local HTTP, use a private IP or .local name.": {
+      "comment": "Recovery message when accessing or playing music. [CHAR_LIMIT=170]"
+    },
+    "Use the address of your Plex Media Server, not app.plex.tv. Cadence saves this connection in the iOS Keychain.": {
+      "comment": "Connection form for a home Plex music server. [CHAR_LIMIT=220]"
+    },
+    "Your Plex library": {
+      "comment": "Library action or status for the local and Plex music sources. [CHAR_LIMIT=60]"
+    },
+    "Your original file for “%@” will stay in Files.": {
+      "comment": "Confirm removing an imported copy; %@ is a song title such as Intro. [CHAR_LIMIT=94]"
+    }
+  },
+  "version": "1.0"
+}

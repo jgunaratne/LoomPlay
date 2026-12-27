@@ -1,0 +1,10 @@
+// Copy this file to Config/Local.xcconfig and fill it in.
+
+// Your 10-character Apple team ID.
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Any ID that nobody else uses.
+CADENCE_BUNDLE_ID = com.yourname.cadence
+
+// Only with a provisioning profile that includes CarPlay audio:
+// CODE_SIGN_ENTITLEMENTS = Config/CarPlay.entitlements
