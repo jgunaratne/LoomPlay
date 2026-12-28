@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct CadenceApp: App {
+struct LoomPlayApp: App {
   @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
   private let library = MusicLibrary.shared
 

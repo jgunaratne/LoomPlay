@@ -22,7 +22,7 @@ final class PlexStream: NSObject, @preconcurrency AVAssetResourceLoaderDelegate 
   }
 
   func asset() throws -> AVURLAsset {
-    guard let url = URL(string: "cadence://audio/\(UUID()).\(format.rawValue)") else {
+    guard let url = URL(string: "loomplay://audio/\(UUID()).\(format.rawValue)") else {
       throw PlexError.address
     }
     let asset = AVURLAsset(url: url)

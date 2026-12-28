@@ -11,14 +11,14 @@ other downloads to build.
 
 ## Run it in the simulator
 
-1. Open `Cadence.xcodeproj`.
-2. Choose the **Cadence** scheme and an iPhone simulator.
+1. Open `LoomPlay.xcodeproj`.
+2. Choose the **LoomPlay** scheme and an iPhone simulator.
 3. Press **⌘R** to run, or **⌘U** to run the tests.
 
 From Terminal, use the name of a simulator you have (`xcrun simctl list devices available`):
 
 ```bash
-xcodebuild -project Cadence.xcodeproj -scheme Cadence \
+xcodebuild -project LoomPlay.xcodeproj -scheme LoomPlay \
   -destination 'platform=iOS Simulator,name=iPhone 17 Pro' test
 ```
 
@@ -54,7 +54,7 @@ CODE_SIGN_ENTITLEMENTS = Config/CarPlay.entitlements
 ## Project layout
 
 ```text
-Cadence/
+LoomPlay/
 ├── App/            # LoomPlayApp, RootView, Info.plist
 ├── Models/         # Song, SongDetails, Album, Artist, Genre, PlayQueue
 ├── Library/        # MusicLibrary, LocalMusic, Downloads, PlaylistStore
@@ -70,7 +70,7 @@ Cadence/
 │   └── Settings/   # ServerView (Plex, Downloads, Gemini settings)
 └── Resources/      # Assets.xcassets, AppIcon.icon, Localizable.xcstrings
 
-CadenceTests/
+LoomPlayTests/
 ├── Support/        # PlexFixture and audio test fixtures
 ├── PlexClientTests.swift
 ├── PlayerTests.swift

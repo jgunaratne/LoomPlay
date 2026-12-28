@@ -8,7 +8,7 @@
 		AA0000000000000000000064 = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
-			path = CadenceApp.swift;
+			path = LoomPlayApp.swift;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000065 = {
@@ -579,7 +579,7 @@
 				AA00000000000000000000A1,
 				AA00000000000000000000C4,
 			);
-			path = Cadence;
+			path = LoomPlay;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000C5 = {
@@ -800,13 +800,13 @@
 				AA00000000000000000000E7,
 				AA00000000000000000000E9,
 			);
-			path = CadenceTests;
+			path = LoomPlayTests;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000EB = {
 			isa = PBXFileReference;
 			lastKnownFileType = text.xcconfig;
-			path = Cadence.xcconfig;
+			path = LoomPlay.xcconfig;
 			sourceTree = "<group>";
 		};
 		AA00000000000000000000EC = {
@@ -835,14 +835,14 @@
 			isa = PBXFileReference;
 			explicitFileType = wrapper.application;
 			includeInIndex = 0;
-			path = Cadence.app;
+			path = LoomPlay.app;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
 		AA0000000000000000000004 = {
 			isa = PBXFileReference;
 			explicitFileType = wrapper.cfbundle;
 			includeInIndex = 0;
-			path = CadenceTests.xctest;
+			path = LoomPlayTests.xctest;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
 		AA00000000000000000000EE = {
@@ -876,7 +876,7 @@
 			containerPortal = AA0000000000000000000001;
 			proxyType = 1;
 			remoteGlobalIDString = AA000000000000000000000A;
-			remoteInfo = Cadence;
+			remoteInfo = LoomPlay;
 		};
 		AA000000000000000000000C = {
 			isa = PBXTargetDependency;
@@ -946,8 +946,8 @@
 		AA00000000000000000000F2 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID)";
-				INFOPLIST_FILE = Cadence/App/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(LOOMPLAY_BUNDLE_ID)";
+				INFOPLIST_FILE = LoomPlay/App/Info.plist;
 				GENERATE_INFOPLIST_FILE = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -961,8 +961,8 @@
 		AA00000000000000000000F3 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID)";
-				INFOPLIST_FILE = Cadence/App/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(LOOMPLAY_BUNDLE_ID)";
+				INFOPLIST_FILE = LoomPlay/App/Info.plist;
 				GENERATE_INFOPLIST_FILE = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -985,9 +985,9 @@
 		AA00000000000000000000F5 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID).tests";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(LOOMPLAY_BUNDLE_ID).tests";
 				GENERATE_INFOPLIST_FILE = YES;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Cadence.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Cadence";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LoomPlay.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LoomPlay";
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1001,9 +1001,9 @@
 		AA00000000000000000000F6 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				PRODUCT_BUNDLE_IDENTIFIER = "$(CADENCE_BUNDLE_ID).tests";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(LOOMPLAY_BUNDLE_ID).tests";
 				GENERATE_INFOPLIST_FILE = YES;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Cadence.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Cadence";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LoomPlay.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LoomPlay";
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1087,7 +1087,7 @@
 		};
 		AA000000000000000000000A = {
 			isa = PBXNativeTarget;
-			name = Cadence;
+			name = LoomPlay;
 			buildConfigurationList = AA00000000000000000000F4;
 			buildPhases = (
 				AA00000000000000000000F8,
@@ -1098,7 +1098,7 @@
 			);
 			dependencies = (
 			);
-			productName = Cadence;
+			productName = LoomPlay;
 			productReference = AA0000000000000000000003;
 			productType = "com.apple.product-type.application";
 		};
@@ -1143,7 +1143,7 @@
 		};
 		AA000000000000000000000B = {
 			isa = PBXNativeTarget;
-			name = CadenceTests;
+			name = LoomPlayTests;
 			buildConfigurationList = AA00000000000000000000F7;
 			buildPhases = (
 				AA00000000000000000000FB,
@@ -1155,7 +1155,7 @@
 			dependencies = (
 				AA000000000000000000000C,
 			);
-			productName = CadenceTests;
+			productName = LoomPlayTests;
 			productReference = AA0000000000000000000004;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};

@@ -1,6 +1,6 @@
 import XCTest
 
-@testable import Cadence
+@testable import LoomPlay
 
 final class DownloadsAndPlaylistsTests: XCTestCase {
   func testDownloadProblems() throws {

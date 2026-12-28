@@ -2,7 +2,7 @@ import AVFoundation
 import Foundation
 import XCTest
 
-@testable import Cadence
+@testable import LoomPlay
 
 final class PlexClientTests: XCTestCase {
   func testServerNormalizesWebURLAndKeepsTokenOutOfURL() throws {
@@ -92,7 +92,7 @@ final class PlexClientTests: XCTestCase {
       client: PlexClient(server: server, session: session),
       part: "/library/parts/1/file.flac", format: .flac)
     let asset = try stream.asset()
-    XCTAssertEqual(asset.url.scheme, "cadence")
+    XCTAssertEqual(asset.url.scheme, "loomplay")
     XCTAssertNil(asset.url.query)
     let temporary = try await stream.temporaryCopy()
     defer { try? FileManager.default.removeItem(at: temporary) }

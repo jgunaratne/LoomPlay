@@ -4,7 +4,7 @@
 DEVELOPMENT_TEAM = ABCDE12345
 
 // Any ID that nobody else uses.
-CADENCE_BUNDLE_ID = com.yourname.cadence
+LOOMPLAY_BUNDLE_ID = com.yourname.loomplay
 
 // Only with a provisioning profile that includes CarPlay audio:
 // CODE_SIGN_ENTITLEMENTS = Config/CarPlay.entitlements

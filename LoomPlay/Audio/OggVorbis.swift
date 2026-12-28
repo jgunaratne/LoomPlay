@@ -226,7 +226,7 @@ struct OggPackets {
   }
 }
 
-/// Checks that a file holds sound that Cadence can play.
+/// Checks that a file holds sound that LoomPlay can play.
 func isPlayableAudio(_ url: URL) async -> Bool {
   if OggVorbis.isVorbis(url) {
     return ((try? OggVorbis.details(of: url))?.duration ?? 0) > 0

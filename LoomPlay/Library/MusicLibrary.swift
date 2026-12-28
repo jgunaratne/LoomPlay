@@ -25,7 +25,7 @@ final class MusicLibrary {
   private(set) var opening = true
   private(set) var importing = false
   private(set) var loading = false
-  /// Songs on the server that Cadence can't play, by format.
+  /// Songs on the server that LoomPlay can't play, by format.
   private(set) var leftOut: [String: Int] = [:]
   private(set) var serverError: String?
   /// Files the user added, as opposed to downloads from Plex.

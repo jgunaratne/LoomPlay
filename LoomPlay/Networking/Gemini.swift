@@ -29,7 +29,7 @@ struct PlaylistDraft: Equatable, Sendable {
 
 struct GeminiClient: Sendable {
   static let model = "gemini-4-neon"
-  static let keychain = KeychainItem(service: "Cadence.Gemini")
+  static let keychain = KeychainItem(service: "LoomPlay.Gemini")
   private static let session: URLSession = {
     let configuration = URLSessionConfiguration.ephemeral
     configuration.urlCache = nil

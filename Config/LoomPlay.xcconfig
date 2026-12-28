@@ -1,6 +1,6 @@
 // Shared settings. Put your own values in Config/Local.xcconfig, which Git ignores.
 
-CADENCE_BUNDLE_ID = app.cadence.musicplayer
+LOOMPLAY_BUNDLE_ID = app.loomplay.musicplayer
 DEVELOPMENT_TEAM =
 
 // Apple must approve the CarPlay entitlement for a real iPhone. The simulator doesn't check.

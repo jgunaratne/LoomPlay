@@ -1,6 +1,6 @@
 import XCTest
 
-@testable import Cadence
+@testable import LoomPlay
 
 final class LibraryGroupingTests: XCTestCase {
   func testFormatNames() {
@@ -46,7 +46,7 @@ final class LibraryGroupingTests: XCTestCase {
     XCTAssertEqual(other.format, .flac)
     for imported in [song, other] {
       XCTAssertEqual(imported.title, "Test tone")
-      XCTAssertEqual(imported.artist, "Cadence")
+      XCTAssertEqual(imported.artist, "LoomPlay")
       XCTAssertEqual(imported.album, "Fixtures")
     }
     XCTAssertEqual(other.duration, 1.25, accuracy: 0.1)

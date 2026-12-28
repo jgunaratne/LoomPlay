@@ -56,7 +56,7 @@ struct PlexServer: Codable, Sendable {
 
 enum ServerStore {
   // The original name. Changing it would sign people out.
-  private static let item = KeychainItem(service: "Cadence.Plex")
+  private static let item = KeychainItem(service: "LoomPlay.Plex")
 
   static func load() throws -> PlexServer? {
     guard let data = try item.load() else { return nil }

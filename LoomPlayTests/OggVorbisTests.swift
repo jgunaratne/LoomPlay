@@ -1,7 +1,7 @@
 import AVFoundation
 import XCTest
 
-@testable import Cadence
+@testable import LoomPlay
 
 final class OggVorbisTests: XCTestCase {
   func testVorbisMatchesReferenceDecoder() async throws {

@@ -15,7 +15,7 @@ final class Downloads {
     var attempts: Int?
   }
 
-  nonisolated static let sessionID = "Cadence.downloads"
+  nonisolated static let sessionID = "LoomPlay.downloads"
   nonisolated static let folder = URL.applicationSupportDirectory.appending(path: "Downloads")
 
   private(set) var items: [Song.ID: Item] = [:]
